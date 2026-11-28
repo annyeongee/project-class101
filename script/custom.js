@@ -7,7 +7,7 @@ fetch('경로')
 })
 */
 
-fetch('/cloneCoding-Class101/include/footer.html')
+fetch('/project-class101/include/footer.html')
 .then(response => response.text())
 .then(data => {
   document.querySelector('.footer-include').innerHTML = data;
@@ -27,7 +27,7 @@ fetch('/cloneCoding-Class101/include/footer.html')
   })
 });
 
-fetch('/cloneCoding-Class101/include/header.html')
+fetch('/project-class101/include/header.html')
 .then(response => response.text())
 .then(data => {
   document.querySelector('.header-include').innerHTML = data;
